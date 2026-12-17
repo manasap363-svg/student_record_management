@@ -1,0 +1,167 @@
+:root {
+    --srms-ink: #1d2939;
+    --srms-muted: #667085;
+    --srms-brand: #2457a7;
+    --srms-brand-dark: #193f7a;
+    --srms-border: #e4e9f0;
+    --srms-surface: #ffffff;
+    --srms-background: #f3f6fa;
+}
+
+body.site-body {
+    background-color: var(--srms-background);
+    color: var(--srms-ink);
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.site-navbar {
+    background: linear-gradient(110deg, #17365f, #2457a7);
+    box-shadow: 0 2px 12px rgb(23 54 95 / 16%);
+}
+
+.site-navbar .navbar-brand {
+    font-size: 1.05rem;
+    font-weight: 650;
+    letter-spacing: 0.01em;
+}
+
+.site-navbar .nav-link {
+    font-weight: 500;
+}
+
+.site-main {
+    padding-top: 2rem !important;
+    padding-bottom: 2.5rem !important;
+}
+
+.site-main h1,
+.site-main h2 {
+    color: var(--srms-ink);
+    font-weight: 650;
+    letter-spacing: -0.025em;
+}
+
+.text-muted {
+    color: var(--srms-muted) !important;
+}
+
+.btn {
+    border-radius: 0.5rem;
+    font-weight: 550;
+    padding: 0.55rem 0.95rem;
+}
+
+.btn-sm {
+    border-radius: 0.4rem;
+    padding: 0.35rem 0.65rem;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--srms-brand);
+    --bs-btn-border-color: var(--srms-brand);
+    --bs-btn-hover-bg: var(--srms-brand-dark);
+    --bs-btn-hover-border-color: var(--srms-brand-dark);
+    --bs-btn-active-bg: var(--srms-brand-dark);
+    --bs-btn-active-border-color: var(--srms-brand-dark);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--srms-brand);
+    --bs-btn-border-color: #b9c9e2;
+    --bs-btn-hover-bg: var(--srms-brand);
+    --bs-btn-hover-border-color: var(--srms-brand);
+}
+
+.form-control,
+.form-select {
+    border-color: #d3dbe6;
+    border-radius: 0.5rem;
+    color: var(--srms-ink);
+    min-height: 2.75rem;
+}
+
+.form-control::placeholder {
+    color: #98a2b3;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #7da2d7;
+    box-shadow: 0 0 0 0.2rem rgb(36 87 167 / 14%);
+}
+
+.student-form {
+    background-color: var(--srms-surface);
+    border: 1px solid var(--srms-border);
+    border-radius: 0.85rem;
+    box-shadow: 0 8px 24px rgb(29 41 57 / 5%);
+    padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.student-form label {
+    color: #344054;
+    font-size: 0.925rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.table-responsive {
+    background-color: var(--srms-surface);
+    border: 1px solid var(--srms-border);
+    border-radius: 0.85rem;
+    box-shadow: 0 6px 20px rgb(29 41 57 / 4%);
+}
+
+.table {
+    --bs-table-bg: var(--srms-surface);
+    --bs-table-color: var(--srms-ink);
+    --bs-table-hover-bg: #f5f8fc;
+    --bs-table-hover-color: var(--srms-ink);
+    margin-bottom: 0;
+    min-width: 850px;
+}
+
+.table thead th {
+    background-color: #f5f7fa;
+    border-bottom: 1px solid var(--srms-border);
+    color: #475467;
+    font-size: 0.8rem;
+    font-weight: 650;
+    letter-spacing: 0.035em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.table > :not(caption) > * > * {
+    border-color: #edf0f4;
+    padding: 0.85rem 0.9rem;
+}
+
+.table tbody tr:last-child > * {
+    border-bottom-width: 0;
+}
+
+.site-main .card {
+    background-color: var(--srms-surface);
+    border-radius: 0.85rem;
+    box-shadow: 0 8px 24px rgb(29 41 57 / 5%);
+}
+
+.site-footer {
+    background-color: var(--srms-surface);
+    border-color: var(--srms-border) !important;
+}
+
+@media (max-width: 575.98px) {
+    .site-navbar .navbar-brand {
+        font-size: 0.95rem;
+    }
+
+    .site-main {
+        padding-top: 1.5rem !important;
+    }
+
+    .site-main > .d-flex {
+        align-items: stretch !important;
+    }
+}
